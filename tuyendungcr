@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuyển Dụng CR SPORT - Designer & Content Marketer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#FF5722',
+                            dark: '#0f172a',
+                            card: '#1e293b',
+                            text: '#94a3b8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 3s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #FF5722, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(255, 87, 34, 0.5);
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-card border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-display font-black text-3xl tracking-tighter text-white">CR <span class="text-brand-orange">SPORT</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#ve-chung-toi" class="text-gray-300 hover:text-white transition font-medium">Về chúng tôi</a>
+                    <a href="#vi-tri" class="text-gray-300 hover:text-white transition font-medium">Vị trí tuyển dụng</a>
+                    <a href="#quyen-loi" class="text-gray-300 hover:text-white transition font-medium">Quyền lợi</a>
+                </div>
+                <div>
+                    <a href="#ung-tuyen" class="bg-brand-orange text-white px-6 py-2 rounded-full font-bold hover:bg-orange-600 transition btn-glow">
+                        Ứng tuyển ngay
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Abstract Background Elements -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+            <div class="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] bg-brand-orange rounded-full mix-blend-multiply filter blur-[128px] opacity-20"></div>
+            <div class="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-blue-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-20"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-brand-orange font-bold tracking-wide uppercase text-sm mb-4">Tuyển dụng tại TP Huế</h2>
+            <h1 class="text-5xl md:text-7xl font-display font-black text-white mb-6 leading-tight">
+                Kiến tạo tương lai <br>
+                <span class="gradient-text">Thời trang Thể thao</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-brand-text">
+                CR SPORT đang tìm kiếm những mảnh ghép tài năng, am hiểu công nghệ và đam mê sáng tạo để cùng bứt phá.
+            </p>
+            
+            <!-- Quick Info Bar -->
+            <div class="mt-10 flex flex-wrap justify-center gap-4 md:gap-8 text-sm md:text-base text-gray-300">
+                <div class="flex items-center glass-card px-4 py-2 rounded-lg">
+                    <i class="fas fa-map-marker-alt text-brand-orange mr-2"></i>
+                    KQH Đồng Cát, Thủy Bằng, TP Huế
+                </div>
+                <div class="flex items-center glass-card px-4 py-2 rounded-lg">
+                    <i class="fas fa-clock text-brand-orange mr-2"></i>
+                    Thứ 2 - Thứ 7 (8:00 - 17:30)
+                </div>
+                <div class="flex items-center glass-card px-4 py-2 rounded-lg">
+                    <i class="fas fa-money-bill-wave text-brand-orange mr-2"></i>
+                    Lương thỏa thuận theo năng lực
+                </div>
+            </div>
+            
+            <div class="mt-10 animate-bounce-slow">
+                <a href="#vi-tri" class="text-gray-400 hover:text-white transition">
+                    <i class="fas fa-chevron-down text-3xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Positions Section -->
+    <section id="vi-tri" class="py-20 bg-slate-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4">Vị trí đang mở</h2>
+                <div class="w-24 h-1 bg-brand-orange mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Designer Card -->
+                <div class="glass-card rounded-2xl p-8 hover:bg-slate-800 transition duration-300 border-t-4 border-brand-orange transform hover:-translate-y-2">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="bg-orange-500/10 p-3 rounded-lg">
+                            <i class="fas fa-pen-nib text-3xl text-brand-orange"></i>
+                        </div>
+                        <span class="bg-gray-700 text-xs font-bold px-3 py-1 rounded-full text-white uppercase tracking-wide">01 Vị trí</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Graphic Designer</h3>
+                    <p class="text-brand-text mb-6">Sáng tạo hình ảnh thương hiệu, ứng dụng AI vào quy trình thiết kế.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div>
+                            <h4 class="text-white font-semibold mb-2 text-sm uppercase">Mô tả công việc:</h4>
+                            <ul class="text-gray-400 text-sm space-y-2">
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>Thiết kế ấn phẩm Marketing Online (Social, Banner, TMĐT).</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>Thiết kế UI/UX cơ bản (Website, Landing Page).</li>
+                                <li class="flex items-start"><i class="fas fa-bolt text-yellow-500 mt-1 mr-2"></i>Ứng dụng AI (Prompting, tạo concept) để tối ưu thiết kế.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>Nghiên cứu xu hướng thời trang thể thao.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-semibold mb-2 text-sm uppercase">Yêu cầu:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-slate-700 rounded text-xs text-gray-300">Photoshop/Ai</span>
+                                <span class="px-3 py-1 bg-slate-700 rounded text-xs text-gray-300">AI Prompting</span>
+                                <span class="px-3 py-1 bg-slate-700 rounded text-xs text-gray-300">Thẩm mỹ tốt</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#ung-tuyen" onclick="setSubject('Designer')" class="block text-center w-full py-3 border border-brand-orange text-brand-orange hover:bg-brand-orange hover:text-white rounded-lg font-bold transition">Ứng tuyển ngay</a>
+                </div>
+
+                <!-- Content Marketer Card -->
+                <div class="glass-card rounded-2xl p-8 hover:bg-slate-800 transition duration-300 border-t-4 border-blue-500 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="bg-blue-500/10 p-3 rounded-lg">
+                            <i class="fas fa-bullhorn text-3xl text-blue-500"></i>
+                        </div>
+                        <span class="bg-gray-700 text-xs font-bold px-3 py-1 rounded-full text-white uppercase tracking-wide">01 Vị trí</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Content Marketer</h3>
+                    <p class="text-brand-text mb-6">Xây dựng chiến lược nội dung, quản lý đa kênh và phát triển thương hiệu.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div>
+                            <h4 class="text-white font-semibold mb-2 text-sm uppercase">Mô tả công việc:</h4>
+                            <ul class="text-gray-400 text-sm space-y-2">
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>Lập kế hoạch & Triển khai Content Marketing.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>Quản lý kênh: TikTok, Fanpage, Website.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>Phối hợp Designer sản xuất nội dung chất lượng.</li>
+                                <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>Phân tích chỉ số (Analytics), báo cáo và tối ưu.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-semibold mb-2 text-sm uppercase">Yêu cầu:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-slate-700 rounded text-xs text-gray-300">Marketing Background</span>
+                                <span class="px-3 py-1 bg-slate-700 rounded text-xs text-gray-300">Tư duy Content</span>
+                                <span class="px-3 py-1 bg-slate-700 rounded text-xs text-gray-300">Thích sáng tạo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#ung-tuyen" onclick="setSubject('Content Marketer')" class="block text-center w-full py-3 border border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white rounded-lg font-bold transition">Ứng tuyển ngay</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="quyen-loi" class="py-20 bg-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4">Tại sao chọn CR SPORT?</h2>
+                <p class="text-brand-text">Môi trường làm việc lý tưởng để phát triển sự nghiệp của bạn</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-6 bg-slate-900 rounded-xl text-center hover:bg-slate-700 transition">
+                    <i class="fas fa-rocket text-4xl text-brand-orange mb-4"></i>
+                    <h3 class="font-bold text-white mb-2">Môi trường năng động</h3>
+                    <p class="text-sm text-gray-400">Chuyên nghiệp, cởi mở, nhiều cơ hội thăng tiến.</p>
+                </div>
+                <div class="p-6 bg-slate-900 rounded-xl text-center hover:bg-slate-700 transition">
+                    <i class="fas fa-plane-departure text-4xl text-blue-400 mb-4"></i>
+                    <h3 class="font-bold text-white mb-2">Team Building</h3>
+                    <p class="text-sm text-gray-400">Du lịch thường niên, hoạt động gắn kết đội ngũ.</p>
+                </div>
+                <div class="p-6 bg-slate-900 rounded-xl text-center hover:bg-slate-700 transition">
+                    <i class="fas fa-chalkboard-teacher text-4xl text-green-400 mb-4"></i>
+                    <h3 class="font-bold text-white mb-2">Đào tạo chuyên sâu</h3>
+                    <p class="text-sm text-gray-400">Phát triển kỹ năng chuyên môn liên tục.</p>
+                </div>
+                <div class="p-6 bg-slate-900 rounded-xl text-center hover:bg-slate-700 transition">
+                    <i class="fas fa-utensils text-4xl text-yellow-400 mb-4"></i>
+                    <h3 class="font-bold text-white mb-2">Phúc lợi đầy đủ</h3>
+                    <p class="text-sm text-gray-400">Cung cấp thiết bị làm việc, trợ cấp ăn trưa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Apply Section -->
+    <section id="ung-tuyen" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-orange to-red-600 opacity-10"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl font-display font-black text-white mb-6">Sẵn sàng gia nhập?</h2>
+            <p class="text-xl text-gray-300 mb-10">Gửi hồ sơ của bạn cho chúng tôi ngay hôm nay.</p>
+
+            <div class="bg-slate-900 p-8 rounded-2xl shadow-2xl border border-gray-700 max-w-2xl mx-auto">
+                <div class="mb-6">
+                    <p class="text-gray-400 text-sm mb-2 uppercase tracking-wide">Gửi CV & Portfolio về:</p>
+                    <div class="flex items-center justify-center space-x-4 bg-black/30 p-4 rounded-lg cursor-pointer group" onclick="copyEmail()">
+                        <span class="text-xl md:text-2xl font-mono text-white" id="email-text">crmarketing2026@gmail.com</span>
+                        <i class="fas fa-copy text-gray-500 group-hover:text-white transition"></i>
+                    </div>
+                    <p id="copy-feedback" class="text-green-500 text-sm mt-2 opacity-0 transition">Đã sao chép email!</p>
+                </div>
+
+                <div class="text-left bg-gray-800 p-4 rounded-lg">
+                    <p class="text-gray-400 text-xs mb-1">Cấu trúc tiêu đề Email:</p>
+                    <code class="text-brand-orange font-mono text-sm md:text-base block">[ <span id="subject-placeholder">VỊ TRÍ ỨNG TUYỂN</span> ] - HỌ VÀ TÊN</code>
+                </div>
+                
+                <div class="mt-8 flex justify-center">
+                    <a href="mailto:crmarketing2026@gmail.com" class="bg-white text-brand-orange px-8 py-3 rounded-full font-bold hover:bg-gray-200 transition transform hover:scale-105">
+                        <i class="fas fa-paper-plane mr-2"></i> Gửi Email Ngay
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="font-display font-bold text-xl text-white mb-2">CR SPORT</p>
+            <p class="text-gray-500 text-sm">Tuyển dụng 2024-2025. KQH Đồng Cát, Thủy Bằng, TP Huế.</p>
+        </div>
+    </footer>
+
+    <script>
+        function copyEmail() {
+            const email = document.getElementById('email-text').innerText;
+            navigator.clipboard.writeText(email).then(() => {
+                const feedback = document.getElementById('copy-feedback');
+                feedback.classList.remove('opacity-0');
+                setTimeout(() => {
+                    feedback.classList.add('opacity-0');
+                }, 2000);
+            });
+        }
+
+        function setSubject(role) {
+            const placeholder = document.getElementById('subject-placeholder');
+            placeholder.innerText = role.toUpperCase();
+            
+            // Scroll to apply section smoothly
+            document.getElementById('ung-tuyen').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+    </script>
+</body>
+</html>
